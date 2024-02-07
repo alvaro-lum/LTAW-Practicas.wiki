@@ -9,15 +9,15 @@ Por hacer:
 
 # Índice
 
-* [Documentación personal.](#Documentación personal.)
-* Equipo empleado.
-* Enlaces.
-* Licencia.
+* [Documentación personal](#Documentación personal)
+* Equipo empleado
+* Enlaces
+* Licencia
 
-## Documentación personal.
+## Documentación personal
 
-## Equipo empleado.
+## Equipo empleado
 
-## Enlaces.
+## Enlaces
 
-## Licencia.
+## Licencia
