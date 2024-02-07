@@ -11,11 +11,11 @@ Por hacer:
 * [Licencia.](https://github.com/alvaro-lum/LTAW-Practicas/wiki#licencia)
 
 ## Documentación personal
-Mi nombre es **Álvaro Lumbreras Romero**.  
-Mi fecha de nacimiento es el **6/6/2000**.  
-Actualmente estoy estudiando en la **_URJC_**, cursando un **_Grado de ingeniería de sistemas audiovisuales y multimedia_**.  
-Las dos lenguas que hablo son **Español** e **Inglés**.  
-Mi Instagram es **_@alvaromg66_** y Twitter **_@alvaromg66_**.
+* Mi nombre es **Álvaro Lumbreras Romero**.  
+* Mi fecha de nacimiento es el **6/6/2000**.  
+* Actualmente estoy estudiando en la **_URJC_**, cursando un **_Grado de ingeniería de sistemas audiovisuales y multimedia_**.  
+* Las dos lenguas que hablo son **Español** e **Inglés**.  
+* Mi Instagram es **_@alvaromg66_** y Twitter **_@alvaromg66_**.
 
 Y aquí un Peepo porque sí:  
 ![](https://raw.githubusercontent.com/alvaro-lum/LTAW-Practicas/main/P0/Peepo.webp)
