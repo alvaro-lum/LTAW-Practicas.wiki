@@ -6,3 +6,18 @@ Por hacer:
 * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 ![](https://raw.githubusercontent.com/alvaro-lum/LTAW-Practicas/e743489aca37f00b986ba90cb3cf552d0e88e5a7/P0/Portada.svg)
+
+# Índice
+
+* [Documentación personal.](#Documentación personal.)
+* Equipo empleado.
+* Enlaces.
+* Licencia.
+
+## Documentación personal.
+
+## Equipo empleado.
+
+## Enlaces.
+
+## Licencia.
