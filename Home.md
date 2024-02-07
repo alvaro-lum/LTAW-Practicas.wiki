@@ -12,7 +12,7 @@ Por hacer:
 * [Documentación personal](https://github.com/alvaro-lum/LTAW-Practicas/wiki#documentaci%C3%B3n-personal)
 * [Equipo empleado](https://github.com/alvaro-lum/LTAW-Practicas/wiki#equipo-empleado)
 * [Enlaces](https://github.com/alvaro-lum/LTAW-Practicas/wiki#enlaces)
-* Licencia
+* [Licencia.](https://github.com/alvaro-lum/LTAW-Practicas/wiki#licencia)
 
 ## Documentación personal
 
