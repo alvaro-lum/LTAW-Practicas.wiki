@@ -9,7 +9,7 @@ Por hacer:
 
 # Índice
 
-* [Documentación personal](#Documentación personal)
+* [Documentación personal](https://github.com/alvaro-lum/LTAW-Practicas/wiki#documentaci%C3%B3n-personal)
 * Equipo empleado
 * Enlaces
 * Licencia
