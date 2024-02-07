@@ -1,6 +1,5 @@
 Por hacer:
 
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
 ![](https://raw.githubusercontent.com/alvaro-lum/LTAW-Practicas/e743489aca37f00b986ba90cb3cf552d0e88e5a7/P0/Portada.svg)
 
@@ -12,6 +11,14 @@ Por hacer:
 * [Licencia.](https://github.com/alvaro-lum/LTAW-Practicas/wiki#licencia)
 
 ## Documentación personal
+Mi nombre es **Álvaro Lumbreras Romero**.  
+Mi fecha de nacimiento es el **6/6/2000**.  
+Actualmente estoy estudiando en la **_URJC_**, cursando un **_Grado de ingeniería de sistemas audiovisuales y multimedia_**.  
+Las dos lenguas que hablo son **Español** e **Inglés**.  
+Mi Instagram es **_@alvaromg66_** y Twitter **_@alvaromg66_**.
+
+Y aquí un Peepo porque sí:  
+![](https://raw.githubusercontent.com/alvaro-lum/LTAW-Practicas/main/P0/Peepo.webp)
 
 ## Equipo empleado
 
