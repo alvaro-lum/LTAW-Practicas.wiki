@@ -21,6 +21,10 @@ Y aquí un Peepo porque sí:
 ![](https://raw.githubusercontent.com/alvaro-lum/LTAW-Practicas/main/P0/Peepo.webp)
 
 ## Equipo empleado
+|         | Hardware | memoria| procesador| graficos| Cap. del disco| Sis. operativo|
+|---------|-------|------|------|------|------|------|
+|  Universidad |   1   |   2  |   3  |  4   |   3  |  4   |
+|  en casa |   2   |   4  |   6  |  8   |   3  |  4   |
 
 ## Enlaces
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
