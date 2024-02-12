@@ -24,7 +24,7 @@ Y aquí un Peepo porque sí:
 |         | Hardware | memoria| procesador| graficos| Cap. del disco| Sis. operativo|
 |---------|-------|------|------|------|------|------|
 |  Universidad |   HP HP EliteDesk 800 G4 TWR   |   8,0 GiB  |   Intel® Core™ i5-8500 CPU @ 3.00GHz × 6  |  Mesa Intel® UHD Graphics 630 (CFL GT2)   |   256,1 GB  |  Ubuntu 22.04.3 LTS   |
-|  en casa |   2   |   4  |   6  |  8   |   3  |  Windows 10   |
+|  en casa |   DESKTOP-89LU6GQ   |   16,0 GB  |   AMD Ryzen 5 2600X Six-Core Processor 3.60 GHz  |  NVIDIA GeForce GTX 1660 Super |   930 GB  |  Windows 10 Pro   |
 
 ## Enlaces
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
