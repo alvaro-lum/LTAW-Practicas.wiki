@@ -23,8 +23,8 @@ Y aquí un Peepo porque sí:
 ## Equipo empleado
 |         | Hardware | memoria| procesador| graficos| Cap. del disco| Sis. operativo|
 |---------|-------|------|------|------|------|------|
-|  Universidad |   1   |   2  |   3  |  4   |   3  |  4   |
-|  en casa |   2   |   4  |   6  |  8   |   3  |  4   |
+|  Universidad |   HP HP EliteDesk 800 G4 TWR   |   8,0 GiB  |   Intel® Core™ i5-8500 CPU @ 3.00GHz × 6  |  Mesa Intel® UHD Graphics 630 (CFL GT2)   |   256,1 GB  |  Ubuntu 22.04.3 LTS   |
+|  en casa |   2   |   4  |   6  |  8   |   3  |  Windows 10   |
 
 ## Enlaces
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
