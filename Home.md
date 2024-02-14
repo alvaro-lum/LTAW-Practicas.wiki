@@ -11,6 +11,11 @@ Por hacer:
 * [Licencia.](https://github.com/alvaro-lum/LTAW-Practicas/wiki#licencia)
 
 # Practicas.
+* [Práctica 1](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-1)
+* Práctica 2
+* Práctica 3
+* Práctica 4
+* Práctica 5
 
 ## Documentación personal
 * Mi nombre es **Álvaro Lumbreras Romero**.  
