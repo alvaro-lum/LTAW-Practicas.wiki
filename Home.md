@@ -24,7 +24,6 @@ Por hacer:
 * Las dos lenguas que hablo son **Español** e **Inglés**.  
 * Mi Instagram es **_@alvaromg66_** y Twitter **_@alvaromg66_**.
 
-Y aquí un Peepo porque sí:  
 ![](https://raw.githubusercontent.com/alvaro-lum/LTAW-Practicas/main/P0/Peepo.webp)
 
 ## Equipo empleado
