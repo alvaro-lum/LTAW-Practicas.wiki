@@ -10,6 +10,8 @@ Por hacer:
 * [Enlaces](https://github.com/alvaro-lum/LTAW-Practicas/wiki#enlaces)
 * [Licencia.](https://github.com/alvaro-lum/LTAW-Practicas/wiki#licencia)
 
+# Practicas.
+
 ## Documentación personal
 * Mi nombre es **Álvaro Lumbreras Romero**.  
 * Mi fecha de nacimiento es el **6/6/2000**.  
