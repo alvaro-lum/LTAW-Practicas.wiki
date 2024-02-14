@@ -1,6 +1,5 @@
-[Inicio](https://github.com/alvaro-lum/LTAW-Practicas/wiki/P%C3%A1gina-Principal.)  
 ## Documentación
-
+* [Inicio](https://github.com/alvaro-lum/LTAW-Practicas/wiki/P%C3%A1gina-Principal.)  
 * [Práctica 1](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-1)
 * Práctica 2
 * Práctica 3
