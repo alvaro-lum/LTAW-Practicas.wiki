@@ -15,7 +15,7 @@
 * [Autor](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/_edit#autor)
 * [Licencia](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/_edit#licencia)
 # Introducción
-En esta práctica vamos a hacer una aplicación web estática que simula una tienda en la que venderemos 4 productos, en mi caso se trantan de Gafas de VR o realidad aumentada. El front-end, que es lo que ve el usuario, esta compuesto de HTML, CS y sus respectivos JavaScripts. El servidor esta basado en node.js. Esta práctica la continuare en la practica 2(enlace a ella).
+En esta práctica vamos a hacer una aplicación web estática que simula una tienda en la que venderemos 4 productos, en mi caso se trantan de Gafas de VR o realidad aumentada. El front-end, que es lo que ve el usuario, esta compuesto de HTML, CS y sus respectivos JavaScripts. El servidor esta basado en node.js. Esta práctica la continuare en la [Practica 2](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-2).
 
 Continuar
 
