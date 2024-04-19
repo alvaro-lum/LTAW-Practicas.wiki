@@ -7,7 +7,7 @@
 * [Enlaces](https://github.com/alvaro-lum/LTAW-Practicas/wiki#enlaces)
 * [Licencia.](https://github.com/alvaro-lum/LTAW-Practicas/wiki#licencia)
 
-# Practicas.
+# Prácticas.
 * [Práctica 1](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-1)
 * [Práctica 2](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-2)
 * [Práctica 3](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3)
