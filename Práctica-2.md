@@ -1,5 +1,5 @@
 # Práctica 2
-![](https://github.com/alvaro-lum/LTAW-Practicas/blob/main/P2/wiki/Portada.png)  
+ 
 ![](https://github.com/alvaro-lum/LTAW-Practicas/blob/main/P2/wiki/tienda.PNG)  
 
 # Índice
