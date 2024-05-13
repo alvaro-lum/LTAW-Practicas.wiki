@@ -9,7 +9,7 @@
 * [Mejoras.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#mejoras-1)  
 * [Documentación técnica.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#documentaci%C3%B3n-t%C3%A9cnica)
 * [Autor.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#autor)  
-* [Licencia.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#licencia)  
+* [Licencia.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#licencia)  
 
 # Introducción.  
 Hacer una aplicación Web de Chat, en el que múltiples usuarios puedan hablar entre sí a través del Navegador. La aplicación consiste en un programa servidor hecho en nodejs, al que se conectan los clientes desde los navegadores. Cada vez que un usuario se conecte al servidor se le enviará un mensaje de bienvenida, que sólo él verá, y aunciará al resto de participantes que se ha conectado alguien nuevo
