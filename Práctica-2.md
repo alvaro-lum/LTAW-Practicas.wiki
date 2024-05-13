@@ -4,7 +4,7 @@
 
 # Índice
 * [Introducción.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#introducci%C3%B3n)
-* [Manual de usuario.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#manual-de-usuario)
+* [Manual de usuario.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#base-de-datos-en-fichero-json)
 * [Características.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#caracter%C3%ADsticas)
 * [Mejoras.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#mejoras-1)  
 * [Autor.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#autor)  
