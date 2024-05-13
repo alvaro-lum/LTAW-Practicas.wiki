@@ -9,7 +9,7 @@
 * [Mejoras.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#mejoras)
 * [Documentación técnica.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#documentaci%C3%B3n-t%C3%A9cnica)
 * [Autor.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#autor) 
-* [Licencia.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-4/_edit#licencia)
+* [Licencia.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#licencia)
 
 ## Introducción.  
 
