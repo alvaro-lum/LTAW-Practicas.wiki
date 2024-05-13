@@ -3,7 +3,7 @@
 ![](https://github.com/alvaro-lum/LTAW-Practicas/blob/main/P2/wiki/tienda.PNG)  
 
 # Índice
-* [Introducción.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#introducci%C3%B3n)
+* [Introducción.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#introducci%C3%B3n)
 * [Manual de usuario.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#manual-de-usuario)
 * [Características.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#caracter%C3%ADsticas)
 * [Mejoras.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#mejoras-1)  
