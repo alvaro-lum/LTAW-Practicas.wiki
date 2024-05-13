@@ -6,7 +6,7 @@
 * [Introducción.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#introducci%C3%B3n)
 * [Manual de usuario.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#manual-de-usuario)
 * [Características.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#caracter%C3%ADsticas)
-* [Mejoras.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#mejoras-1)  
+* [Mejoras.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#mejoras-1)  
 * [Autor.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#autor)  
 * [Licencia.](https://github.com/alvaro-lum/LTAW-Practicas/wiki/Pr%C3%A1ctica-2#licencia)
 
